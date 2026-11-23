@@ -9,6 +9,23 @@
   },
   "entries": [
     {
+      "id": "20261122-220036-bbe1",
+      "title": "Unknown Commander",
+      "commanders": [],
+      "guild": null,
+      "dateStart": "2026-11-23T03:00:36.123Z",
+      "dateEnd": "2026-11-23T03:00:36.123Z",
+      "dateLabel": "11/22/2026, 10:00:36 PM - 11/22/2026, 10:00:36 PM",
+      "url": "https://fpoxy.github.io/fafo-raids/?report=20261122-220036-bbe1",
+      "publishedBy": "fpoxy",
+      "summary": {
+        "borderlandsPct": null,
+        "mapSlices": [],
+        "avgSquadSize": 0,
+        "avgEnemySize": 0
+      }
+    },
+    {
       "id": "20261117-201627-ekey",
       "title": "Lightspeed Jack",
       "commanders": [
