@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261202-200634-l5x6",
+      "title": "Tilted Illusion",
+      "commanders": [
+        "Tilted Illusion"
+      ],
+      "guild": {
+        "id": "ECA67DFD-F97A-EF11-81A9-8FB5CFBE7766",
+        "name": "Learning The Hard Way",
+        "tag": "FAFO"
+      },
+      "dateStart": "2026-12-03T01:06:34.000Z",
+      "dateEnd": "2026-12-03T01:52:11.695Z",
+      "dateLabel": "12/2/2026, 8:06:34 PM - 12/2/2026, 8:52:11 PM",
+      "url": "https://fpoxy.github.io/fafo-raids/?report=20261202-200634-l5x6",
+      "publishedBy": "fpoxy",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 19,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 38,
+        "avgEnemySize": 44
+      }
+    },
+    {
       "id": "20261202-201245-iaas",
       "title": "Tilted Illusion",
       "commanders": [
