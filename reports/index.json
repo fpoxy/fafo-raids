@@ -5,9 +5,38 @@
   "glassSurfaces": false,
   "generator": {
     "app": "axibridge",
-    "version": "3.25.0"
+    "version": "3.25.2"
   },
   "entries": [
+    {
+      "id": "20261202-201245-iaas",
+      "title": "Tilted Illusion",
+      "commanders": [
+        "Tilted Illusion"
+      ],
+      "guild": {
+        "id": "ECA67DFD-F97A-EF11-81A9-8FB5CFBE7766",
+        "name": "Learning The Hard Way",
+        "tag": "FAFO"
+      },
+      "dateStart": "2026-12-03T01:12:45.000Z",
+      "dateEnd": "2026-12-03T02:14:50.556Z",
+      "dateLabel": "12/2/2026, 8:12:45 PM - 12/2/2026, 9:14:50 PM",
+      "url": "https://fpoxy.github.io/fafo-raids/?report=20261202-201245-iaas",
+      "publishedBy": "fpoxy",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 21,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 36,
+        "avgEnemySize": 42
+      }
+    },
     {
       "id": "20261201-195904-0j2e",
       "title": "Lightspeed Jack",
