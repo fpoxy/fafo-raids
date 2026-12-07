@@ -9,6 +9,40 @@
   },
   "entries": [
     {
+      "id": "20261206-200339-t651",
+      "title": "Lightspeed Jack",
+      "commanders": [
+        "Lightspeed Jack"
+      ],
+      "guild": {
+        "id": "4A6FEFBA-E8A7-F111-BB1F-12683E7B69EB",
+        "name": "F Around Find Ponies",
+        "tag": "FAFP"
+      },
+      "dateStart": "2026-12-07T01:03:39.000Z",
+      "dateEnd": "2026-12-07T03:18:25.975Z",
+      "dateLabel": "12/6/2026, 8:03:39 PM - 12/6/2026, 10:18:25 PM",
+      "url": "https://fpoxy.github.io/fafo-raids/?report=20261206-200339-t651",
+      "publishedBy": "fpoxy",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 10,
+            "color": "#64748b"
+          },
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 6,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 36,
+        "avgEnemySize": 44
+      }
+    },
+    {
       "id": "20261202-200634-l5x6",
       "title": "Tilted Illusion",
       "commanders": [
