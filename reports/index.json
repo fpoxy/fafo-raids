@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261215-213157-zml7",
+      "title": "Lightspeed Jack",
+      "commanders": [
+        "Lightspeed Jack"
+      ],
+      "guild": {
+        "id": "ECA67DFD-F97A-EF11-81A9-8FB5CFBE7766",
+        "name": "Learning The Hard Way",
+        "tag": "FAFO"
+      },
+      "dateStart": "2026-12-16T02:31:57.000Z",
+      "dateEnd": "2026-12-16T02:49:48.869Z",
+      "dateLabel": "12/15/2026, 9:31:57 PM - 12/15/2026, 9:49:48 PM",
+      "url": "https://fpoxy.github.io/fafo-raids/?report=20261215-213157-zml7",
+      "publishedBy": "fpoxy",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 10,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 36,
+        "avgEnemySize": 54
+      }
+    },
+    {
       "id": "20261215-205958-yi0y",
       "title": "Lightspeed Jack",
       "commanders": [
